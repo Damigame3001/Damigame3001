@@ -17,6 +17,11 @@ I’m Damilola, a freelance QA engineer in Ibadan, Nigeria. I work remotely with
 | **What if the network drops during a save?** | [Droppie Shop · Web](https://damilolaqa.com/work/droppie-shop) · I reproduced a profile stuck in a saving state and documented the steps and expected recovery. |
 | **Can an attendee get from payment to their ticket?** | [Partyra · Web, mobile and API](https://damilolaqa.com/work/partyra-event-platform-qa) · I tested ticketing, payments, mobile tickets and the admin workflows behind them. |
 
+## Explore the test code
+
+- [SauceDemo · Cypress and Postman](https://github.com/Damigame3001/sauceDemoAutomation) - Follow the login, cart and checkout tests, then review the API collection and test strategy.
+- [City Spaces and Bookings · Cypress](https://github.com/Damigame3001/City_Spaces_And_Bookings) - Browse the automation project alongside [the booking platform case study](https://damilolaqa.com/work/cityspaces).
+
 ## Working with me
 
 I start with the flow your customers depend on. You get a prioritised list of risks, reproducible steps, expected and actual behaviour, and evidence your developers can use. For repeatable checks, I work with Cypress, Postman and Appium.
