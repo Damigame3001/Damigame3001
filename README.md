@@ -1,132 +1,26 @@
-# Hi, I'm Damilola Oyelade 👋
+[![Damilola Oyelade, freelance QA engineer for web, mobile, API and AI products](./qa-trace.svg)](https://damilolaqa.com/)
 
-### Quality Assurance Engineer | Manual Testing | API Testing | Test Automation
+[**Discuss your release ↗**](https://damilolaqa.com/contact) · [QA case studies](https://damilolaqa.com/work) · [Upwork](https://www.upwork.com/freelancers/damilolaoyelade) · [LinkedIn](https://www.linkedin.com/in/oyeladedamilola/)
 
-📍 Ibadan, Nigeria
+## The login said “Success.” Where was the dashboard?
 
-I am a Quality Assurance Engineer focused on delivering reliable, user-friendly, and high-quality software products.
+On [Backend.IM](https://damilolaqa.com/work/backend-im), our team documented a sign-in that looked successful but left the user short of the dashboard. I contributed test cases and Cypress coverage. That’s why I follow a user journey past the success message.
 
-I specialize in identifying critical defects, validating business requirements, improving user experience, and ensuring smooth releases across web, mobile, and SaaS applications.
+I’m Damilola, a freelance QA engineer in Ibadan, Nigeria. I work remotely with product teams to investigate failures, document how to reproduce them and check fixes before release.
 
-Over the past few years, I have tested healthcare platforms, AI-powered products, event management systems, productivity tools, and business applications, collaborating closely with developers, designers, and product teams to improve product quality.
+## What I look for
 
----
+| A question worth testing | How I investigated it |
+| --- | --- |
+| **Can two accounts share a phone safely?** | [GlowPeeps · Android](https://damilolaqa.com/work/glowpeeps-android-qa) · I tested session isolation alongside onboarding, matching and chat. My report covered 33 defects with screenshots and recordings. |
+| **Does the AI recommend what it says?** | [Otopair · AI](https://damilolaqa.com/work/otopair) · I ran five scenarios by voice and text, then compared each answer with the repair shops shown on screen. |
+| **What if the network drops during a save?** | [Droppie Shop · Web](https://damilolaqa.com/work/droppie-shop) · I reproduced a profile stuck in a saving state and documented the steps and expected recovery. |
+| **Can an attendee get from payment to their ticket?** | [Partyra · Web, mobile and API](https://damilolaqa.com/work/partyra-event-platform-qa) · I tested ticketing, payments, mobile tickets and the admin workflows behind them. |
 
-## 🔍 Areas of Expertise
+## Working with me
 
-* Functional Testing
-* Regression Testing
-* Exploratory Testing
-* API Testing
-* Mobile Application Testing
-* UI/UX Validation
-* Cross-Browser Testing
-* Defect Reporting & Tracking
-* Test Case Design
-* End-to-End Testing
-* User Acceptance Testing (UAT)
+I start with the flow your customers depend on. You get a prioritised list of risks, reproducible steps, expected and actual behaviour, and evidence your developers can use. For repeatable checks, I work with Cypress, Postman and Appium.
 
----
+[Compare testing services](https://damilolaqa.com/services) · [Explore my portfolio](https://damilolaqa.com/) · [Email me](mailto:oyeladedamilola47@gmail.com)
 
-## 🛠 Testing Tools & Technologies
-
-### QA & Testing
-
-* Cypress
-* Postman
-* Appium
-* BrowserStack
-* Charles Proxy
-
-### Project & Defect Management
-
-* Jira
-* ClickUp
-* Trello
-* Notion
-
-### Documentation & Reporting
-
-* Jam.dev
-* Loom
-* Google Workspace
-* Microsoft Excel
-
-### Technical Skills
-
-* JavaScript
-* HTML
-* CSS
-* Git & GitHub
-
----
-
-## 🚀 Featured Testing Projects
-
-### TeraCare
-
-Healthcare platform covering:
-
-* Patient Mobile App
-* Doctor Web Portal
-* Admin Dashboard
-
-Activities:
-
-* Functional Testing
-* Regression Testing
-* Bug Reporting
-* Feature Verification
-* User Flow Validation
-
-### Partyra Ecosystem
-
-Platforms:
-
-* Partyra
-* Passr
-* Radr
-
-Activities:
-
-* End-to-End Testing
-* Mobile Application Testing
-* Production Validation
-* Release Verification
-* API Testing
-* Bug Tracking
-
-### LIVEMY.APP
-
-Activities:
-
-* Exploratory Testing
-* Authentication Testing
-* Deployment Validation
-* UX Review
-* Security Observation Testing
-
----
-
-## 🌱 Currently Learning
-
-* Advanced Cypress Automation
-* Appium Mobile Automation
-* Playwright
-* CI/CD Testing Integration
-* Performance Testing
-
----
-
-## 🎯 Career Goal
-
-To contribute to building reliable products that users trust while continuously growing in software quality engineering, automation, and testing strategy.
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: https://www.linkedin.com/in/oyeladedamilola/
-* Upwork: https://www.upwork.com/freelancers/damilolaoyelade
-* Email: [oyeladedamilola47@gmail.com](mailto:oyeladedamilola47@gmail.com)
-
+**Planning a release?** [Send me your platform, target date and the one flow you’re worried about.](https://damilolaqa.com/contact)
